@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "939649296708",
+    "project_id": "weathernow-59768",
+    "storage_bucket": "weathernow-59768.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:939649296708:android:2c8c8e7c7858247b3bcf11",
+        "android_client_info": {
+          "package_name": "com.example.weathernow"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyADMG9UN36BQX-RSH-rOiPI5C28JsnUqug"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}

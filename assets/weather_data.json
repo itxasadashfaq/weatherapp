@@ -1,0 +1,15 @@
+{
+  "city": "New York",
+  "temp": 24,
+  "condition": "Cloudy",
+  "aqi": 42,
+  "forecast": [
+    {"day": "Mon", "temp": 25, "cond": "Sunny"},
+    {"day": "Tue", "temp": 22, "cond": "Rainy"},
+    {"day": "Wed", "temp": 20, "cond": "Cloudy"},
+    {"day": "Thu", "temp": 24, "cond": "Sunny"},
+    {"day": "Fri", "temp": 26, "cond": "Sunny"},
+    {"day": "Sat", "temp": 23, "cond": "Cloudy"},
+    {"day": "Sun", "temp": 21, "cond": "Rainy"}
+  ]
+}
